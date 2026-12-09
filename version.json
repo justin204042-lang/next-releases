@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "url": "https://raw.githubusercontent.com/justin204042-lang/next-releases/main/next.apk",
-  "changelog": "无需再装 Shizuku：改用纯无障碍服务，任意 App 复制都能弹窗，不装额外软件、不要 root；弹窗灵动岛 Q 弹动画 + 点空白收起"
+  "changelog": "修复更新无反应：新增实时下载进度条、下载完自动进入安装、授权后自动续装、国内备用源兜底；复制弹窗无需 Shizuku"
 }
