@@ -1,0 +1,6 @@
+{
+  "versionCode": 4,
+  "versionName": "1.3",
+  "url": "https://raw.githubusercontent.com/justin204042-lang/next-releases/main/next.apk",
+  "changelog": "修复保存按钮显示异常；新增应用内自动更新（打开自动检查新版本）"
+}
