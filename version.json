@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "url": "https://raw.githubusercontent.com/justin204042-lang/next-releases/main/next.apk",
-  "changelog": "彻底解决微信等后台复制不弹窗（新增Shizuku增强）；弹窗灵动岛Q弹动画+点空白收起；所有设置弹窗统一圆角风格"
+  "changelog": "无需再装 Shizuku：改用纯无障碍服务，任意 App 复制都能弹窗，不装额外软件、不要 root；弹窗灵动岛 Q 弹动画 + 点空白收起"
 }
