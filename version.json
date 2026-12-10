@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 9,
+  "versionName": "1.8",
   "url": "https://raw.githubusercontent.com/justin204042-lang/next-releases/main/next.apk",
-  "changelog": "修复更新无反应：新增实时下载进度条、下载完自动进入安装、授权后自动续装、国内备用源兜底；复制弹窗无需 Shizuku"
+  "changelog": "修复复制后莫名跳到 Next 主界面（中转页任务栈隔离）；修复偶发不弹（读剪贴板失败自动重试、放宽连续复制限流）；弹窗改为从屏幕边缘挤出、反向缩回"
 }
