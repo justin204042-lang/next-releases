@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "url": "https://raw.githubusercontent.com/justin204042-lang/next-releases/main/next.apk",
-  "changelog": "新增桌面小部件（仿小米日程/待办样式，桌面直接勾完成）；设置和体检页加了明显返回按钮、底部导航固定不随内容滚动；修复从首页进设置后回不去主界面；连续复制不再漏弹"
+  "changelog": "桌面小部件增加到 5 个：总览、待办、纪念日倒数日、日历日程、倒数日大字。倒数日会同时显示「哪一天」和「几天后」。设置页新增小部件一键添加入口。全部页面整体下移，标题不再和状态栏重叠。"
 }
